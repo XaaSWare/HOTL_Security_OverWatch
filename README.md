@@ -1,4 +1,4 @@
-<p align="left"><img src="assets/XaaSWare_Black.png" alt="XaaSWare" width="180"></p>
+<p align="left"><img src="assets/XaaSWare_HOTL_Black.png" alt="XaaSWare · Human on the Loop" width="300"></p>
 
 # HOTL Security OverWatch
 © 2026 XaaSWare™ All Rights Reserved. XaaSWare, Inc. :: One World Trade Center Suite 8500 New York, New York 10007 :: 844.247.XaaS Antonio Gutierrez (/ag) - CosmeCode
@@ -57,7 +57,7 @@ Then ask for a "security sweep", "overwatch on this repo", "red-team our agent",
 ```
 skills/xaasware-security-overwatch/SKILL.md   the skill
 docs/overview.html                            branded one-page overview (download it and open it in a browser)
-assets/XaaSWare_Black.png                     XaaSWare logo
+assets/XaaSWare_HOTL_Black.png / _White.png   XaaSWare HOTL logo (v12-2026)
 ```
 
 ## License
