@@ -62,7 +62,11 @@ assets/XaaSWare_HOTL_Black.png / _White.png   XaaSWare HOTL logo (v12-2026)
 
 ## License
 
-MIT. See [LICENSE](LICENSE). XaaSWare™, CosmeCode and the XaaSWare logo are trademarks of XaaSWare, Inc. The license does not grant any rights to use them.
+Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE). XaaSWare™, CosmeCode and the XaaSWare logo are trademarks of XaaSWare, Inc. The license does not grant any rights to use them.
+
+## Intent-as-Code
+
+[.xaasware/intent.yaml](.xaasware/intent.yaml) states this repo's intended security posture and what its agents may do, must ask a YES for, and must never do. Each Repo Report checks the repo against it and reports drift.
 
 ---
 © 2026 XaaSWare™ All Rights Reserved. XaaSWare, Inc. :: One World Trade Center Suite 8500 New York, New York 10007 :: 844.247.XaaS Antonio Gutierrez (/ag) - CosmeCode
