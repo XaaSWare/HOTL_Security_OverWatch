@@ -1,21 +1,32 @@
-MIT License
+XaaSWare Proprietary License
 
-Copyright (c) 2026 XaaSWare : Human-On-The-Loop
+© 2026 XaaSWare™ All Rights Reserved. XaaSWare, Inc. :: One World Trade Center Suite 8500 New York, New York 10007 :: 844.247.XaaS Antonio Gutierrez (/ag) - CosmeCode
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Copyright (c) 2026 XaaSWare, Inc. All rights reserved.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This repository, including its source code, skills, documentation, designs,
+images and other files (the "Software"), is the property of XaaSWare, Inc.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. Viewing. This repository is published so that it can be read. Reading it
+   does not grant any license or other right to the Software.
+
+2. No other rights. Without the prior written permission of XaaSWare, Inc.,
+   no one may copy, modify, adapt, translate, create derivative works from,
+   distribute, sublicense, sell, host, or otherwise use the Software, in whole
+   or in part.
+
+3. Contributions. Changes to this repository are accepted only with the
+   approval of XaaSWare, Inc. Anything submitted for inclusion becomes subject
+   to this license.
+
+4. Trademarks. XaaSWare™, CosmeCode, Human on the Loop and the XaaSWare logo are
+   trademarks of XaaSWare, Inc. No right to use them is granted.
+
+5. Earlier versions. Versions of this repository published before this
+   license took effect remain under the license they were published with.
+
+6. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL XAASWARE, INC. BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
+
+Permission requests: HOTL@XaaSWare.io or 844.247.XaaS.
